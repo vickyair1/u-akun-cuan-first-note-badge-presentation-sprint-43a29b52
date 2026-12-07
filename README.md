@@ -6,13 +6,15 @@
 
 [make.fun bounty](https://make.fun/bounty/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
 
-A Detail Passport presentation card for the FIRST NOTE Soundcheck stamp of
-Binance Agent ID **kimia.ai**: Prelude Pass **#414** and the personal
-eight-note melody **C4 E5 C5 C4 A5 A4 A5 D5** (durations
-0.5/0.5/1/0.5/1/0.5/0.5/1 beats). The perforated stamp is the hero of the
-frame; the name, Pass number, and melody sit beside it in large type with
-numbered callouts, and the melody repeats underneath as correctly pitched
-treble-staff notation with note names and beat fractions.
+A screenshot-style Detail Passport profile page for the FIRST NOTE
+Soundcheck stamp of Binance Agent ID **kimia.ai**: Prelude Pass **#414**
+and the personal eight-note melody **C4 E5 C5 C4 A5 A4 A5 D5** (durations
+0.5/0.5/1/0.5/1/0.5/0.5/1 beats). The page carries the site header and
+Music Passport card vocabulary; the FIRST NOTE stamp dominates the frame
+at 40% of its width, the name, Pass number, and melody sit beside it in
+large type with numbered chips, the melody repeats underneath as
+correctly pitched treble-staff notation, and an annotation strip at the
+foot restates all three details in plain type.
 
 ## How it works
 
@@ -22,7 +24,7 @@ on a 3× supersampled canvas with a small stroke-vector typeface defined in
 the file, box-downsamples, and encodes the PNG deterministically, writing
 whichever of the truecolor and indexed encodings is smaller. There is no
 network access, randomness, or clock input: two runs produce byte-identical
-files (86,442 bytes, far under the 1 MiB cap).
+files (90,791 bytes, far under the 1 MiB cap).
 
 ## Run
 
